@@ -1,140 +1,132 @@
 {
-  "date": "2026-11-30",
-  "weekday": "週一",
+  "date": "2026-12-01",
+  "weekday": "週二",
   "must_read": [
-    {
-      "title": "Anthropic 宣布暫停新 AI 模型發布，推遲預訓練至明年 1 月",
-      "hint": "Dario Amodei 公開呼籲立法強制要求安全評估，AI 開發節奏進入監管博弈期",
-      "article_id": "must-1"
-    },
-    {
-      "title": "歐盟《數位公平法》草案：禁止未成年人付費抽卡與課金進展機制",
-      "hint": "若通過，所有 PEGI 18 以下遊戲的未成年玩家均受限，抽卡商業模式面臨結構性挑戰",
-      "article_id": "must-2"
-    },
-    {
-      "title": "G-STAR 2026 閉幕：三巨頭缺席、海外廠商補位，韓國遊戲展生態鬆動",
-      "hint": "Nexon、NC、Netmarble 均缺席，HoYoverse 睽違四年回歸，日韓市場競爭版圖重組",
-      "article_id": "must-3"
-    }
+    { "title": "Anthropic 延後下一代模型訓練 6 週", "hint": "百名工程師轉安全，AI 競速突然踩煞車，對台廠 AI 工具整合節奏有影響", "article_id": "must-1" },
+    { "title": "香港 SFC 虛擬資產新法案送立法會", "hint": "四類服務全面納管，加密交易商、顧問、資管、託管缺牌即違法", "article_id": "must-2" },
+    { "title": "Google Gemini 4 Neon 在部分基準追平 Claude Opus 5.5", "hint": "AI 工具選型格局再洗牌，過去視為頂規的選項已非唯一", "article_id": "must-3" }
   ],
   "tw": [
     {
+      "id": "must-2",
       "category": "industry",
-      "title": "台灣 10 月製造業景氣黃紅燈，半導體與電腦電子業雙亮紅燈",
-      "summary": "台灣經濟研究院公布 10 月製造業景氣信號值達 17.02 分，較 9 月增加 0.56 分，燈號維持黃紅燈。電子零組件業與電腦電子產品業均亮紅燈，主因為 AI 晶片需求持續帶動先進製程與高階封裝產能擴充；但市場開始擔憂 AI 資本支出回報疑慮。",
-      "impact": "對你的意義：台灣 AI 算力基礎設施仍在建設高峰，AI 推理雲端服務短期成本不會因景氣修正驟升。但「AI 資本支出回報疑慮」正在形成市場雜音，若主要客戶縮手，2027 年算力租用費用曲線需重新評估。",
-      "date": "2026-11-30",
-      "source": "台灣科技新聞網",
-      "link": "https://www.technice.com.tw/experience/gov/332478/"
+      "title": "香港 SFC 虛擬資產新法案送立法會一讀，四類服務全面納管",
+      "summary": "香港《虛擬資產服務（修訂）條例草案 2026》12 月 2 日進行立法會第一讀，擬將 SFC 牌照或登記制度延伸至虛擬資產經紀、投資顧問、資產管理及託管服務，受金管局監管的銀行亦需向 SFC 完成登記。",
+      "impact": "對你的意義：若草案通過，香港作為台廠出海加密/Web3 付費的中間市場門檻大幅提升；現有未持牌的夥伴需在過渡期內取得資格，影響以香港作為海外首站的業者佈局時程。",
+      "date": "2026-12-01",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/11/20/hong-kong-moves-to-extend-crypto-licensing-rules-to-brokers-advisers-and-custodians",
+      "link_text": "原文連結"
     },
     {
-      "category": "industry",
-      "title": "SEMI 總裁：台灣半導體到 2029 年都是供不應求，AI 為核心驅動",
-      "summary": "SEMI 台灣區總裁曹世綸表示，台灣半導體供應鏈預估到 2028 至 2029 年仍將持續供不應求狀態，主因為 AI 相關算力需求持續旺盛。工研院預估 2026 年台灣半導體產值逾 9.7 兆元，2027 年可達 11.8 兆元，年增 21.5%。",
-      "impact": "對你的意義：台灣 AI 算力基礎設施的建設週期至少延伸至 2029 年，意味依賴台灣雲端算力的 AI 開發工具長期處於供給緊張狀態。建議提前鎖定 AI 推理服務合約或評估多雲策略，不要假設 AI 算力會自然變便宜。",
+      "category": "strategy",
+      "title": "台灣半導體明年產值預估衝 11.8 兆，AI 進入「驗收期」",
+      "summary": "台經院預估 2027 年台灣半導體產值達 11.8 兆元新台幣，年增 21.5%。分析師指出 AI 產業已從「夢想期」進入「驗收期」，市場開始要求 AI 投資具體兌現 ROI。",
+      "impact": "對你的意義：「驗收期」意味品牌方對 AI 工具的採購決策將更審慎——Tim 在產品規劃時若引入 AI 助手類功能，需有更明確的量化效益數字來說服決策者，而非訴諸潮流。",
+      "date": "2026-11-30",
+      "source": "聯合新聞網",
+      "link": "https://money.udn.com/money/story/10869/9870045",
+      "link_text": "原文連結"
+    },
+    {
+      "category": "work",
+      "title": "台灣四家遊戲業者完成 FIDO 數位信任驗證，推動無密碼登入落地",
+      "summary": "在數位發展部數位產業署指導及工研院協助下，4 家台灣核心遊戲業者完成數位信任場域驗證，重點為 FIDO 無密碼登入機制的遊戲場景實作。",
+      "impact": "對你的意義：FIDO 驗證向下延伸至手遊登入，代表「帳號安全」即將成為台灣版手遊的合規基本要求。若你的產品未來要在台灣市場上架或與台廠合作，需提早評估登入流程的改造成本。",
+      "date": "2026-11-02",
+      "source": "工商時報",
+      "link": "https://www.ctee.com.tw/news/20261102700988-431204",
+      "link_text": "原文連結"
+    },
+    {
+      "category": "strategy",
+      "title": "SEMI 台灣區總裁：台灣半導體供應鏈 2029 年前持續供不應求",
+      "summary": "SEMI 台灣區總裁曹世綸 11 月 23 日表示，AI 晶片需求仍在加速，目前沒有主要業者下修短期展望，預估台灣半導體供應鏈直到 2028–2029 年都將維持供不應求。",
+      "impact": "對你的意義：台積電持續加大資本支出（2026 年已上修至 600–640 億美元），供應鏈滿載也意味晶片導入遊戲硬體或 AI 功能的成本與交期壓力仍將持續——需關注國際市場裝置升換代時程是否因此放緩。",
       "date": "2026-11-23",
       "source": "工商時報",
-      "link": "https://www.ctee.com.tw/news/20261123701733-430503"
-    },
-    {
-      "category": "strategy",
-      "title": "中國擬立法強制未滿 16 歲玩家進入「未成年人模式」，抽卡機制首當其衝",
-      "summary": "中國 2026 年 9 月公布的《網絡遊戲管理辦法（修訂征求意見稿）》提出，未滿 16 歲用戶須強制進入「未成年人模式」，現有抽卡、簽到回饋、限時禮包等機制需依新規審查設計。現行法規已禁止抽卡機制誘導未成年消費，消費上限依年齡分段（8-16 歲月上限 200 元）。該草案目前仍在征求意見階段，尚未正式施行。",
-      "impact": "對你的意義：中國市場若通過「未成年人模式」強制化，台廠所有在中國上線或計畫上線的手遊均需系統性改造抽卡與課金流程。現在就應評估遊戲核心循環對未成年管制的依賴程度，提早做合規設計，避免版號申請時被退件。",
-      "date": "2026-11-28",
-      "source": "知乎",
-      "link": "https://zhuanlan.zhihu.com/p/2086462378842051535"
-    },
-    {
-      "category": "strategy",
-      "title": "中國版號審核 2026：棋牌捕魚停批、抽卡概率必須公示、保底機制透明化",
-      "summary": "中國版號申請常見駁回原因包括抽卡概率未公示、保底機制不透明。棋牌、捕魚類遊戲版號已停批。現行規定要求隨機禮包須公示概率及保底次數，2026 年版號審批節奏較前年收緊，月均批准數量下滑。",
-      "impact": "對你的意義：台廠若計畫申請中國版號，抽卡機制的合規設計必須從立項階段納入，而非後期修補。建議對照最新版號申請合規清單，重新審視遊戲的隨機獎勵設計，避免在審批階段被迫大幅改動核心玩法。",
-      "date": "2026-11-25",
-      "source": "Play 樂園",
-      "link": "https://playleyuan.com/chanye/banhao-shenpi/guochan-banhao/guochan-banhao-zhengce.html"
+      "link": "https://www.ctee.com.tw/news/20261123701733-430503",
+      "link_text": "原文連結"
     }
   ],
   "intl": [
     {
       "id": "must-1",
       "category": "work",
-      "title": "Anthropic 宣布暫停新 AI 模型發布，預訓練延至 2027 年 1 月",
-      "orig_title": "Anthropic is pausing the release of advanced AI models to improve safety",
-      "summary": "Anthropic CEO Dario Amodei 11 月 30 日發表文章，宣布公司暫停新一代前沿 AI 模型的廣泛發布，並將下一代模型的預訓練從 11 月推遲至 2027 年 1 月。Amodei 同步呼籲立法強制要求 AI 公司進行風險評估、獨立測試審計，以及在遞歸自我改進前設置 60-90 天等待期（Anthropic 自身將先試行 14 天版本）。消息公布後 Anthropic 股價開盤上漲約 7%。",
-      "impact": "對你的意義：Anthropic 推遲發布代表短期內 Claude 系列模型不會有重大升級，但現有 Claude Opus 5.5 / Sonnet 5.5 的能力仍可信賴。更重要的是 Amodei 此舉為 AI 監管立法鋪路，若各國跟進要求安全評估，AI 工具的合規成本與迭代週期都可能拉長，現有 AI 工作流的穩定性反而提升。",
+      "title": "Anthropic 延後下一代模型訓練 6 週，逾百名工程師轉移安全部門",
+      "orig_title": "Anthropic CEO details AI training delay as OpenAI echoes calls for guardrails",
+      "summary": "Anthropic CEO Dario Amodei 宣布，下一代基礎模型的預訓練將延遲約 6 週至 2027 年 1 月，同時將超過 100 名技術人員調往安全工作；並提議新模型在協助訓練繼任版本前設 14 天等待期。此舉並非因安全事故觸發，而是主動決策。",
+      "impact": "對你的意義：Anthropic 此舉直接影響你工作中可用的 Claude 模型更新時程；若目前流程依賴特定 Claude 版本的能力，需預留至少 2 個月的等待緩衝。同時，AI 廠商集體踩煞車是訊號，代表「能力邊界」的法規討論即將加速，工具整合策略要更保守。",
       "date": "2026-11-30",
-      "source": "CNN",
-      "link": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "source": "Axios",
+      "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
       "link_text": "原文連結"
     },
     {
-      "id": "must-2",
       "category": "strategy",
-      "title": "歐盟《數位公平法》提案：禁止未成年人付費抽卡與課金進展機制",
-      "orig_title": "European Commission's Digital Fairness Act Proposal Takes Aim at Loot Boxes, In-Game Currencies",
-      "summary": "歐盟委員會 11 月 11 日公布《Digital Fairness Act》（COM(2026) 1100），對未成年人全面禁止付費抽卡與課金進展購買（pay-to-win / pay-to-progress）；成年人則須有選項關閉抽卡機制，並須公示所有物品概率。遊戲年齡評分低於 PEGI 18 均適用「向未成年人提供」認定，業界批評此標準過寬。草案尚需歐洲議會與理事會審議，規定生效後 12 個月施行。違規最高罰款可達全球年營收 6%。",
-      "impact": "對你的意義：若通過，所有在歐洲上架的手遊均需重新設計抽卡系統——未成年用戶的付費機制須強制關閉，成人玩家也要有退出選項與完整概率揭露。台廠在歐洲市場的抽卡商業模型面臨根本性調整壓力，現在應開始規劃合規版本架構，與法務和開發提早溝通。",
-      "date": "2026-11-11",
-      "source": "Inven Global",
-      "link": "https://www.invenglobal.com/articles/28413/leaked-eu-digital-fairness-act-draft-would-ban-paid-loot-boxes-and-pay-to-win-for-minors",
+      "title": "OpenAI 呼籲美國國會立法規範超級智能，設強制安全框架",
+      "orig_title": "Anthropic and OpenAI Call for an AI Slowdown Just as Google's Gemini Makes a Major Comeback",
+      "summary": "Sam Altman 與 Greg Brockman 發表文章，要求美國國會為超級智能建立強制性安全框架；同日 Anthropic 亦公開支持，兩家主要 AI 廠商史上首次同步呼籲政府介入。",
+      "impact": "對你的意義：兩大廠商同步喊話立法，預示美國 AI 監管法案推進概率顯著上升。法規若落地，台灣廠商透過 API 使用 OpenAI/Anthropic 服務可能面臨合規審查義務，早期評估比事後被動應對划算。",
+      "date": "2026-12-01",
+      "source": "Android Headlines",
+      "link": "https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html",
       "link_text": "原文連結"
     },
     {
       "id": "must-3",
-      "category": "industry",
-      "title": "G-STAR 2026 閉幕：201,000 人次、三大韓廠缺席，HoYoverse 睽違四年回歸",
-      "orig_title": "G-STAR 2026 Closes, Drawing 201,000 Visitors Over Four Days",
-      "summary": "韓國最大遊戲展 G-STAR 2026 11 月 22 日於釜山 BEXCO 閉幕，四天吸引約 20.1 萬人次。Nexon、NCSoft、Netmarble 與 Kakao Games 均缺席，僅 Krafton 代表本土五大參展。HoYoverse 睽違四年回歸並首度在韓提供《Honkai: Nexus Anima》試玩；AI 公司 Wrtn Technologies 成為 G-STAR 22 年歷史上首家非遊戲公司主要贊助商。B2B 買家數比去年減少 296 人至 1,894 人。",
-      "impact": "對你的意義：韓國三大遊戲巨頭全面轉向海外市場（Nexon、NC、Netmarble 海外營收均已超過本土），G-STAR 的 B2B 質量下滑意味韓國遊戲產業的全球化重心正在轉移。HoYoverse 強勢回歸韓國，競爭壓力直接升高；台廠若有日韓市場佈局，需重新評估中國廠商在該市場的投入力道。",
-      "date": "2026-11-22",
-      "source": "Inven Global",
-      "link": "https://www.invenglobal.com/articles/28938/g-star-2026-closes-drawing-201000-visitors-over-four-days",
-      "link_text": "原文連結"
-    },
-    {
-      "category": "industry",
-      "title": "NetEase Q3 遊戲收入首次兩年來下滑，押注《Ananta》2027 年翻身",
-      "orig_title": "NetEase's Q3 revenue slips to 27.9 billion yuan as gaming income posts first decline in two years",
-      "summary": "網易 Q3 2026 財報顯示遊戲及相關增值服務收入下滑 1.7% 至 229 億元，為兩年來首次同比下滑。公司對新作《Ananta》（開放世界動作 RPG）寄予厚望，預計 2027 年上線後帶動成長。整體季度營收 279 億元，略低於市場預期。",
-      "impact": "對你的意義：網易這次下滑顯示中國市場對既有遊戲的消費力正在觸頂，大廠也不例外。《Ananta》是網易最重要的押注，若 2027 年全球上線，將在開放世界手遊市場直接對標米哈遊——屆時台廠在東南亞和日韓市場的競爭格局會更擁擠。",
-      "date": "2026-11-19",
-      "source": "BigGo Finance",
-      "link": "https://finance.biggo.com/news/759f30c7-506f-474f-8b5c-74b7693f6a2c",
-      "link_text": "原文連結"
-    },
-    {
-      "category": "industry",
-      "title": "米哈遊新作《Varsapura》公布 31 分鐘實機 Demo，AI 百億投入細節曝光",
-      "orig_title": "MiHoYo Unveils Next-Gen New Gameplay Demo, with RMB 10 Billion AI Investment Plan",
-      "summary": "米哈遊旗下新作《Varsapura》（雨之城）11 月 21 日公布首段 31 分鐘實機試玩影片，定位為次世代旗艦開放世界遊戲。同期披露米哈遊已制定三年 AI 投資計畫，總金額達人民幣 1,000 億元，將用於強化 AI 輔助創作與自動化測試流程。",
-      "impact": "對你的意義：米哈遊以百億人民幣規模押注 AI 研發，代表頂尖競爭對手的開發效率即將大幅躍升。若未來他們能用更少人力製作品質相近的內容，台廠手遊企劃在內容差異化上的壓力將更大。現在了解 AI 輔助創作工具並建立工作流，是縮短與頭部廠商效率差距的關鍵視窗。",
-      "date": "2026-11-21",
-      "source": "36Kr Global",
-      "link": "https://eu.36kr.com/en/p/3565236976532360",
+      "category": "work",
+      "title": "Google Gemini 4 Neon 在編碼、金融、法律基準部分追平 Claude Opus 5.5",
+      "orig_title": "Anthropic and OpenAI Call for an AI Slowdown Just as Google's Gemini Makes a Major Comeback",
+      "summary": "Google 11 月 18 日發布 Gemini 4 Neon，根據 Vals AI 與 Artificial Analysis 測試，其在部分編碼、金融與法律基準分數達到或超越 Claude Opus 5.5，被多個科技媒體描述為 Google 在 AI 能力競爭的「重大回歸」。",
+      "impact": "對你的意義：過去以 Claude Opus 為頂規工具的假設需重新評估；Gemini 4 Neon 若在你的實際工作流中（文案、設計輔助、市場分析）表現相近或更快，切換可能具成本效益。建議在 Anthropic 延遲模型期間，安排 A/B 測試確認最適合的工具組合。",
+      "date": "2026-11-18",
+      "source": "Android Headlines",
+      "link": "https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html",
       "link_text": "原文連結"
     },
     {
       "category": "strategy",
-      "title": "美國 USTR 提議對中國等 14 個貿易夥伴加征 Section 301 關稅",
-      "orig_title": "U.S. proposes new tariffs on 14 trading partners, including China and the EU",
-      "summary": "USTR 11 月 25 日公布 Section 301 關稅草案，擬對包含中國、歐盟等 14 個貿易夥伴加征新關稅，中國適用稅率 20%，疊加舊有 Section 301 關稅後總稅率可能達 40%。書面意見截止日為 2027 年 1 月 5 日，公聽會訂於 1 月 25 日，最終稅率未定。中美關稅休戰期限延至 2027 年 1 月 10 日。",
-      "impact": "對你的意義：新一輪關稅若落地，台廠採購的遊戲開發硬體（伺服器、工作站）及供應鏈成本可能墊高，AI 雲端服務定價也可能連動調整。建議盯緊 2027 年 1 月公聽會結果，在預算規劃中預留 10-15% 的採購成本緩衝。",
-      "date": "2026-11-25",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
+      "title": "中國宣布機器人硬體與軟體出口管制，12 月 29 日生效",
+      "orig_title": "China Sets December 29 Date for New Robotics Export Controls",
+      "summary": "中國商務部 12 月 1 日宣布，對特定先進機器人硬體及軟體實施出口許可管制，12 月 29 日起生效，業界解讀為回應美國晶片出口限制與 FCC 機器人進口禁令。",
+      "impact": "對你的意義：中美技術脫鉤持續深化，若你的產品涉及與中國技術夥伴合作開發 AI NPC、動作捕捉或機器人互動功能，出口管制覆蓋範圍擴大可能增加合規複雜度；台灣作為中間供應鏈節點也需關注轉口限制。",
+      "date": "2026-12-01",
+      "source": "TLDR Daily News",
+      "link": "https://tldrdailynews.com/news/business/technology/china-sets-december-29-date-for-new-robotics-export-controls-eke1fn44cp",
       "link_text": "原文連結"
     },
     {
-      "category": "work",
-      "title": "Google 首次超越 Anthropic 成 OpenRouter 平台最大 AI 模型開支",
-      "orig_title": "Google overtakes Anthropic in AI model spending for the first time in 2026, OpenRouter finds",
-      "summary": "AI 路由平台 OpenRouter 11 月 30 日公告，Google 於 11 月 29 日首次成為其平台上累計消費最高的模型提供商，超越長期居首的 Anthropic。OpenRouter 強調這僅代表其平台數據，不代表整體 AI 市場格局。背景為 Google 近期強化 Gemini 系列推廣與開發者激勵方案。",
-      "impact": "對你的意義：Google Gemini 系列正在縮短與 Claude 的市場差距，AI 工具生態的競爭加劇對用戶有利——可預期兩家會持續推出優惠定價或免費額度。現在是測試 Gemini 2.0 Flash / Pro 系列與 Claude Sonnet 的性價比差異的好時機，不要只黏著單一廠商工具。",
-      "date": "2026-11-30",
-      "source": "Tech Startups",
-      "link": "https://techstartups.com/2026/11/30/google-overtakes-anthropic-in-ai-model-spending-for-the-first-time-in-2026-openrouter-finds/",
+      "category": "strategy",
+      "title": "美國 USTR 提議對中國加徵 20% Section 301 關稅，1 月 5 日截止公眾意見",
+      "orig_title": "US tariff expansion puts Asia's tech exporters at risk despite AI investment support",
+      "summary": "美國 USTR 提議對中國商品加徵最高 20% 的 Section 301 關稅（若談判破裂備選方案為 40%），公眾意見徵集截止 2027 年 1 月 5 日，聽證會預定 1 月 25 日。G20 峰會（12 月 14–15 日）將是觀察美中貿易停戰能否延續的關鍵節點。",
+      "impact": "對你的意義：若關稅上調落地，中國製遊戲硬體（主機周邊、AR 裝置）的進口成本在目標市場（主要是美國）將再次上漲，影響硬體綁定型遊戲的商業模式與市場定價策略。台港澳廠商需評估供應鏈是否有轉移必要。",
+      "date": "2026-12-01",
+      "source": "Tech Node Global",
+      "link": "https://technode.global/2026/12/01/us-tariff-expansion-puts-asias-tech-exporters-at-risk-despite-ai-investment-support-uob/",
+      "link_text": "原文連結"
+    },
+    {
+      "category": "industry",
+      "title": "米哈遊宣布三年 1,000 億人民幣 AI 投資計畫",
+      "orig_title": "ChinaJoy 2026 shows how deeply AI is becoming embedded in gaming",
+      "summary": "米哈遊（HoYoverse）在 ChinaJoy 2026 上宣布三年內投入 1,000 億人民幣用於 AI 基礎設施與研發，同日騰訊展示「Codename Craft」工具，讓無程式背景者可透過自然語言生成可玩原型。",
+      "impact": "對你的意義：中國頭部廠商正在用資本規模構建技術壁壘。若你的產品開發流程尚未引入 AI 生成工具，與中國競品的製作效率差距將在 2–3 年內顯著拉大；同時這也是觀察 AI 如何具體改變遊戲生產流程的第一線案例。",
+      "date": "2026-07-26",
+      "source": "KR Asia",
+      "link": "https://kr-asia.com/chinajoy-2026-shows-how-deeply-ai-is-becoming-embedded-in-gaming",
+      "link_text": "原文連結"
+    },
+    {
+      "category": "industry",
+      "title": "Sony 宣布 2028 年 1 月停止為新 PS 遊戲生產實體碟",
+      "orig_title": "Sony to stop producing physical discs for new PlayStation games in January 2028",
+      "summary": "Sony 宣布將於 2028 年 1 月起停止為新 PlayStation 遊戲生產實體光碟，同步計畫 2027 年 7 月關閉 PS3 與 PS Vita 數位商城。",
+      "impact": "對你的意義：Sony 此舉加速主機遊戲全數位化，代表「首發實體版」的稀缺效應消失，行銷策略需調整（例如以數位限定獎勵取代實體特典）；同時 DLC、後續更新收費模型將成為主流，對台廠佈局主機市場的商業模式設計有直接影響。",
+      "date": "2026-12-01",
+      "source": "Gaming Route",
+      "link": "https://gamingroute.com/gaming-news-today-december-1-2026/",
       "link_text": "原文連結"
     }
   ]
