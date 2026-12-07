@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="brief-date" content="2026-12-06">
+<title>每日新聞 Brief · 2026-12-06</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+<nav class="date-nav" aria-label="日期切換">
+  <a class="date-btn" id="prev-day" href="#" title="前一天">◀</a>
+  <select class="date-select" id="date-select" aria-label="選擇日期">
+    <option value="2026-12-06">2026-12-06（週日）</option>
+  </select>
+  <a class="date-btn" id="next-day" href="#" title="後一天">▶</a>
+  <a class="date-btn latest-btn" href="./" title="跳到最新">🏠 最新</a>
+</nav>
+
+<header>
+  <h1>每日新聞 Brief</h1>
+  <div class="meta-line">
+    <span class="pill" id="current-date-pill">涵蓋日期：2026-12-06（週日）</span>
+    <span>更新：2026-12-07</span>
+    <span id="totals">台港澳 4 則 · 國際 9 則</span>
+  </div>
+</header>
+
+<section class="must-read">
+  <div class="must-read-title">🎯 今日必看 · 3 則</div>
+  <div class="must-read-grid">
+    <a class="must-read-item" href="#intl-6">
+      <span class="num">01</span>
+      <span class="must-title">米哈遊《星塵谷》AI NPC 能記憶對話，改寫遊戲 NPC 設計標準</span>
+      <span class="must-hint">玩家對 NPC 智能的期待值將因此拉高，台廠產品規格需重新評估</span>
+    </a>
+    <a class="must-read-item" href="#intl-9">
+      <span class="num">02</span>
+      <span class="must-title">Google Play 新費率韓國12/31生效，訂閱抽成降至10%</span>
+      <span class="must-hint">分潤結構變動直接影響 IAP 設計，建議盤點現有收益計算公式</span>
+    </a>
+    <a class="must-read-item" href="#intl-2">
+      <span class="num">03</span>
+      <span class="must-title">中國 AI 關鍵金屬60日暫緩即將到期，1月底雙重截止日風險最高</span>
+      <span class="must-hint">鎵鍺管制若與中美休戰同步崩潰，台灣半導體供應鏈衝擊加倍</span>
+    </a>
+  </div>
+</section>
+
+<div class="filters">
+  <button class="chip active" data-filter="all">全部 <span class="chip-count">13</span></button>
+  <button class="chip" data-filter="work">🎯 工作直擊 <span class="chip-count">3</span></button>
+  <button class="chip" data-filter="industry">📊 產業視野 <span class="chip-count">4</span></button>
+  <button class="chip" data-filter="strategy">🌏 策略背景 <span class="chip-count">6</span></button>
+  <input type="search" class="search-input" placeholder="搜尋標題或摘要…" id="search">
+  <div class="legend">
+    <span>🎯 工作直擊</span>
+    <span>📊 產業視野</span>
+    <span>🌏 策略背景</span>
+  </div>
+</div>
+
+<main>
+
+<section>
+  <h2>台港澳 <span class="count" data-count="tw">4 則</span></h2>
+  <div class="news-list" data-region="tw">
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">台積電高層定調 AI 需求不變，明年最大挑戰是海外擴廠成本</div>
+      <div class="summary">台積電半導體產業協會理事長侯永清表示，AI 發展方向未變、訂單尚未調整，長期需求依舊強勁。外資指出雲端 AI 需求至 2027-2028 仍將供不應求，台積電與聯發科為首選標的。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>供應鏈短期穩定確認，AI 工具用量不受硬體斷鏈影響；但海外擴廠推升成本，中長期雲端算力定價可能緩步向上，使用 AI 服務的後端預算需留意漸進漲幅。</div>
+      <div class="footer-meta">
+        <span>2026-12-06</span>
+        <span class="sep">·</span>
+        <span>中時新聞網</span>
+        <span class="sep">·</span>
+        <a href="https://www.chinatimes.com/realtimenews/20261206000014-260410" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">台灣半導體產值今年上看 9.5 兆元，AI 晶片驅動超級循環確立</div>
+      <div class="summary">工研院與多家分析機構估計，2026 年台灣半導體產值挑戰 9.5 兆至 9.76 兆元，年增近 50%，主要由 AI 晶片與先進封裝需求帶動；2027 年估上看 11.8 兆元。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>台灣半導體超級循環確立，AI 供應鏈資本集中在台廠，意味短期算力資源的價格競爭力依然強勁，對使用 AI API 開發遊戲功能的成本預估有利。</div>
+      <div class="footer-meta">
+        <span>2026-12-03</span>
+        <span class="sep">·</span>
+        <span>電子工程專輯 / 自由時報</span>
+        <span class="sep">·</span>
+        <a href="https://www.eettaiwan.com/20261203nt11-taiwan-semiconductor-output-value-2026-ai-opportunities/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">香港虛擬資產服務擴大監管，草案 12/2 立法會首讀</div>
+      <div class="summary">《2026年虛擬資產服務立法（修訂）條例草案》11月20日刊憲，12月2日立法會首讀。草案要求加密資產經紀、顧問、資產管理及托管機構向 SFC 申請牌照，對現有機構沒有自動臨時牌照的過渡安排。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>在港運營的遊戲公司若涉及 NFT 或遊戲代幣交易所，需申請 SFC 牌照，合規成本將顯著上升。現在追蹤草案進程，可在正式通過前預留因應時間。</div>
+      <div class="footer-meta">
+        <span>2026-12-02</span>
+        <span class="sep">·</span>
+        <span>CoinDesk</span>
+        <span class="sep">·</span>
+        <a href="https://www.coindesk.com/policy/2026/11/20/hong-kong-moves-to-extend-crypto-licensing-rules-to-brokers-advisers-and-custodians" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">香港金管局推後量子密碼與代幣化24小時鏈上結算</div>
+      <div class="summary">香港金管局在 2026 香港金融科技周公布四項舉措：代理金融治理、後量子密碼標準、代幣化交易24小時鏈上結算，以及跨境支付連接。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>後量子密碼將在未來數年成為金融基礎設施強制標準；若遊戲公司在港使用數位支付（如 PayMe、FPS），支付技術堆疊在2027年前需完成適配評估。</div>
+      <div class="footer-meta">
+        <span>近期</span>
+        <span class="sep">·</span>
+        <span>PayHOT</span>
+        <span class="sep">·</span>
+        <a href="https://payhot.news/items/trwblynmh1iymguz7egnj80s8" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2>國際 <span class="count" data-count="intl">9 則</span></h2>
+  <div class="news-list" data-region="intl">
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">中美貿易休戰1月10日到期，G20 Miami 峰會是關鍵觀察節點</div>
+      <div class="orig-title">US–China Relations: What to Expect Over the Next 90 Days</div>
+      <div class="summary">美中貿易休戰將於2027年1月10日到期，12月14-15日 G20 Miami 是特朗普與習近平第四次峰會的預期場合，分析師多預期另一短期延長；技術管制與台灣議題是破局的主要風險點。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>若1月10日談判破裂，新一輪出口管制有高機率加碼台灣半導體或科技產品；台廠在此時間窗口內做好備貨與供應多元化，是降低風險的務實選項。</div>
+      <div class="footer-meta">
+        <span>2026-12-06</span>
+        <span class="sep">·</span>
+        <span>Modern Diplomacy</span>
+        <span class="sep">·</span>
+        <a href="https://moderndiplomacy.eu/2026/12/07/us-china-relations-what-to-expect-over-the-next-90-days/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article id="intl-2" data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">中國 AI 關鍵金屬60日暫緩即將到期，鎵鍺銻管制1月27日前懸而未決</div>
+      <div class="orig-title">China Has Put The Metals Behind AI And The Grid On A 60-Day Leash</div>
+      <div class="summary">中國對鎵、鍺、銻等 AI 與電網關鍵金屬的出口管制，對美暫停令僅至2027年1月27日，與中美貿易休戰1月10日到期高度重疊。若談判破裂，兩個截止日幾乎同步，供應衝擊風險最大化。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>鎵、鍺直接影響半導體製程（GaN、SiGe）；若中美局勢在1月同時惡化，台廠代工訂單和備貨策略需提前在12月底前調整，半導體成本可能急漲波及 AI 算力定價。</div>
+      <div class="footer-meta">
+        <span>2026-12-06</span>
+        <span class="sep">·</span>
+        <span>Forbes</span>
+        <span class="sep">·</span>
+        <a href="https://www.forbes.com/sites/kensilverstein/2026/12/06/china-has-put-the-metals-behind-ai-and-the-grid-on-a-60-day-leash/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">中國機器人出口管制12/29生效，軍民兩用算法軟體需申請許可</div>
+      <div class="orig-title">China Sets December 29 Date for New Robotics Export Controls</div>
+      <div class="summary">中國商務部宣布自12月29日起，高端腿式機器人、相關零件及軟體須申請出口許可，官方援引軍民兩用國家安全理由，是許可制而非全面禁止。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>AI 算法出口管制範圍持續擴大；若未來遊戲 AI 中間件（NPC 引擎、物理模擬）被認定具軍民兩用特性，台廠採購中國技術組件需預留審批時間成本。</div>
+      <div class="footer-meta">
+        <span>2026-12-06</span>
+        <span class="sep">·</span>
+        <span>TLDR Daily News</span>
+        <span class="sep">·</span>
+        <a href="https://tldrdailynews.com/news/business/technology/china-sets-december-29-date-for-new-robotics-export-controls-eke1fn44cp" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">OpenAI/Anthropic AI 模型發現加密弱點，後量子遷移加速至2027上半年</div>
+      <div class="orig-title">OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws</div>
+      <div class="summary">OpenAI 與 Anthropic 的未公開模型各自獨立發現現有網路加密數學存在弱點，兩家公司已通報美國政府，聲稱非立即公眾威脅，並宣布提前於2027上半年完成後量子密碼遷移。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>企業使用 Anthropic/OpenAI API 的工具鏈在2027年前需評估憑證與加密庫更新；遊戲後端若依賴這些 AI API，建議列入年度資訊安全審查清單，提前確認供應商升級時程。</div>
+      <div class="footer-meta">
+        <span>2026-12-05</span>
+        <span class="sep">·</span>
+        <span>Fox Business</span>
+        <span class="sep">·</span>
+        <a href="https://foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">Google Gemini 4 多模型曝光，Cobalt 版本已發給早期合作夥伴</div>
+      <div class="orig-title">Multiple Gemini 4 Models Exposed, New Claude Model Imminent</div>
+      <div class="summary">多個 Gemini 4 版本（代號 Krypton、Cobalt、Gluon）曝光，Cobalt 據報已分發早期合作夥伴；新 Claude 旗艦模型也傳即將發布。Google 同日推出 Gemini 4 Live 與即時語音翻譯功能。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>Gemini 4 若全面發布，AI 工具選型格局將重新洗牌；遊戲開發使用 AI 輔助（劇情生成、美術、本地化翻譯）的廠商建議密切追蹤 benchmark，年底前確認生產環境使用的模型版本。</div>
+      <div class="footer-meta">
+        <span>2026-12-06</span>
+        <span class="sep">·</span>
+        <span>KongchangAI</span>
+        <span class="sep">·</span>
+        <a href="https://kongchang.com/en/articles/multiple-gemini-4-models-exposed-new-claude-model-imminent-and-the-full-story-behind-the-ai-encryption-upheaval" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article id="intl-6" data-category="work">
+      <span class="tag tag-work">🎯 工作直擊</span>
+      <div class="title">米哈遊《星塵谷》全球開放測試，AI NPC 能記憶過往對話</div>
+      <div class="orig-title">miHoYo's Life Simulation Game 'Stardust Valley' Enters Open Beta, Planned for Switch 2 Launch Next Year</div>
+      <div class="summary">米哈遊首款生活模擬遊戲《星塵谷》12月4日全球開放測試（PC/iOS/Android），App Store 多國免費榜第一。AI 驅動 NPC「Nalo」可進行即時對話並記憶部分歷史互動，突破傳統預設對白限制。2027年計劃登 Nintendo Switch 2。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>AI NPC 記憶玩家行為是遊戲敘事設計的重要參數更新；若此功能受到玩家認可並商業化成功，台廠手遊的 NPC 規格將面臨期待值升壓，需評估引入 AI 對話層的技術成本與設計影響。</div>
+      <div class="footer-meta">
+        <span>2026-12-04</span>
+        <span class="sep">·</span>
+        <span>Longbridge</span>
+        <span class="sep">·</span>
+        <a href="https://longbridge.com/en/news/307739596" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">Bandai Namco《Synduality Echo of Ada》宣布停服，12/18 停止付費</div>
+      <div class="orig-title">Bandai Namco Schedules Synduality Echo of Ada Shutdown</div>
+      <div class="summary">Bandai Namco 旗下科幻射擊遊戲《Synduality Echo of Ada》付費項目將於12月18日停止，遊戲轉為離線模式預計在2027年5月。正式停服公告定於2027年3月發出。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>另一款高預算 GaaS 新作在初期留存不達標後快速停服；對台廠而言是有效反例——多人 GaaS 前90天 KPI 未達標時，快速止損比持續燒行銷費更是業界慣例，產品規劃需提前設好停服觸發條件。</div>
+      <div class="footer-meta">
+        <span>2026-12-05</span>
+        <span class="sep">·</span>
+        <span>Bandai Namco</span>
+        <span class="sep">·</span>
+        <a href="https://suaragarut.id/en/bandai-namco-schedules-synduality-echo-of-ada-shutdown" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article id="intl-9" data-category="work">
+      <span class="tag tag-work">🎯 工作直擊</span>
+      <div class="title">Google Play 新費率架構韓國 12/31 生效，訂閱抽成降至 10%</div>
+      <div class="orig-title">Google Play &amp; App Store Fees in 2026 (New Rates Explained)</div>
+      <div class="summary">Google Play 自2026年3月起實施新費率架構，將平台服務費與帳單費分離。新用戶首次購買從30%降至20%，訂閱費率降至10%，但另有可選5%結算費。韓國市場12月31日起適用；日本市場9月30日已生效。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>韓國是亞洲指標性手遊市場，新費率結構若擴展至台灣，現有 IAP 分潤計算需要更新；訂閱制遊戲的商業模式相對獲益更多，可評估是否調整付費設計方向，搶在對手前布局。</div>
+      <div class="footer-meta">
+        <span>近期</span>
+        <span class="sep">·</span>
+        <span>Kulana Media</span>
+        <span class="sep">·</span>
+        <a href="https://www.kulanamedia.com/app-store-google-play-fees/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="work">
+      <span class="tag tag-work">🎯 工作直擊</span>
+      <div class="title">NCSOFT 首次跨入次文化題材，《Astrae Oratio》攻日本市場</div>
+      <div class="orig-title">NCSoft, Nexon, Netmarble Take New Titles to Tokyo Game Show</div>
+      <div class="summary">NCSOFT 以《Blue Archive》核心開發者打造《Astrae Oratio》，是該公司首次嘗試次文化題材，東京電玩展吸引約3萬訪客排隊試玩。Nexon、Netmarble 也帶多款新作到場，韓國大廠集體押注日本動漫市場。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>傳統 MMORPG 大廠跨入二次元次文化，日本市場競爭格局正在改寫；台廠若有二次元產品規劃，競品陣容和玩家偏好分析需更新，同時關注《Astrae Oratio》上線後的實際成績。</div>
+      <div class="footer-meta">
+        <span>2026-09-16</span>
+        <span class="sep">·</span>
+        <span>Seoul Economic Daily</span>
+        <span class="sep">·</span>
+        <a href="https://en.sedaily.com/technology/2026/09/16/ncsoft-nexon-netmarble-take-new-titles-to-tokyo-game-show" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="page-footer">
+  <p><strong>篩選準則</strong>：結構變化 &gt; 單一事件 · 原始資料 &gt; 二手報導 · 與你工作相關 &gt; 一般熱度 · 避開紅媒（人民日報／新華社／環球時報／大公文匯等）與純口水新聞。</p>
+</footer>
+
+</div>
+
+<div class="toast" id="toast">已複製到剪貼簿</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
