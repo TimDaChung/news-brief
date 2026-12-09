@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="brief-date" content="2026-12-08">
+<title>每日新聞 Brief · 2026-12-08</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+<nav class="date-nav" aria-label="日期切換">
+  <a class="date-btn" id="prev-day" href="#" title="前一天">◀</a>
+  <select class="date-select" id="date-select" aria-label="選擇日期">
+    <option value="2026-12-08">2026-12-08（週二）</option>
+  </select>
+  <a class="date-btn" id="next-day" href="#" title="後一天">▶</a>
+  <a class="date-btn latest-btn" href="./" title="跳到最新">🏠 最新</a>
+</nav>
+
+<header>
+  <h1>每日新聞 Brief</h1>
+  <div class="meta-line">
+    <span class="pill" id="current-date-pill">涵蓋日期：2026-12-08（週二）</span>
+    <span>更新：2026-12-09</span>
+    <span id="totals">台港澳 4 則 · 國際 6 則</span>
+  </div>
+</header>
+
+<section class="must-read">
+  <div class="must-read-title">🎯 今日必看 · 3 則</div>
+  <div class="must-read-grid">
+    <a class="must-read-item" href="#must-1">
+      <span class="num">01</span>
+      <span class="must-title">OpenAI、Anthropic 未發布模型發現 ECC 加密弱點</span>
+      <span class="must-hint">橢圓曲線加密可能在無量子電腦情況下被破解，遊戲帳號與支付系統面臨安全審查需求</span>
+    </a>
+    <a class="must-read-item" href="#must-2">
+      <span class="num">02</span>
+      <span class="must-title">韓國手遊 IAP 年跌 7%，NCSOFT 崩跌 52%</span>
+      <span class="must-hint">市場頭部集中加劇，Nexon 逆市成長 14%，強 IP 大作才能撐住</span>
+    </a>
+    <a class="must-read-item" href="#must-3">
+      <span class="num">03</span>
+      <span class="must-title">香港虛擬資產服務法草案完成首讀，SFC 發牌擴四類業務</span>
+      <span class="must-hint">含數位資產功能的遊戲若以香港為市場，現在起需確認合規範疇</span>
+    </a>
+  </div>
+</section>
+
+<div class="filters">
+  <button class="chip active" data-filter="all">全部 <span class="chip-count">10</span></button>
+  <button class="chip" data-filter="work">🎯 工作直擊 <span class="chip-count">1</span></button>
+  <button class="chip" data-filter="industry">📊 產業視野 <span class="chip-count">5</span></button>
+  <button class="chip" data-filter="strategy">🌏 策略背景 <span class="chip-count">4</span></button>
+  <input type="search" class="search-input" placeholder="搜尋標題或摘要…" id="search">
+  <div class="legend">
+    <span>🎯 工作直擊</span>
+    <span>📊 產業視野</span>
+    <span>🌏 策略背景</span>
+  </div>
+</div>
+
+<main>
+
+<section>
+  <h2>台港澳 <span class="count" data-count="tw">4 則</span></h2>
+  <div class="news-list" data-region="tw">
+    <article id="must-3" data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">香港《2026 年虛擬資產服務法例修訂》草案立法首讀，SFC 發牌新增四類業務</div>
+      <div class="summary">香港政府 11 月 20 日刊憲《2026 年虛擬資產服務（修訂）條例草案》，12 月 2 日完成立法會首讀。草案新增加密貨幣經紀、投資顧問、資產管理及託管四類業務均須向證監會（SFC）取得牌照或完成註冊；受金管局監管的銀行若提供虛擬資產服務同樣須向 SFC 登記。現有 13 家持牌虛擬資產交易平台已在既有框架下運作。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：台灣手遊公司若旗下產品含虛擬貨幣兌換、鏈上資產或 NFT 功能並以香港玩家為目標市場，現需確認是否觸及四類新監管範疇。SFC 框架收緊將提升合規成本，但制度化後香港市場可預期性反而提高，早做合規評估可搶先佈局。</div>
+      <div class="footer-meta">
+        <span>2026-12-02</span>
+        <span class="sep">·</span>
+        <span>動區動趨 BlockTempo</span>
+        <span class="sep">·</span>
+        <a href="https://www.blocktempo.com/hong-kong-virtual-asset-services-bill-four-categories-registration/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="work">
+      <span class="tag tag-work">🎯 工作直擊</span>
+      <div class="title">台灣 4 家遊戲業者完成 FIDO 無密碼驗證，產業資安門檻正式提升</div>
+      <div class="summary">台灣遊戲產業振興會在數位產業署指導下，宇峻奧汀、奇換橘子、鈊象電子、昱泉國際四家業者完成 FIDO 無密碼身分驗證場域驗證，於 10 月 29 日正式對外發表。FIDO 驗證可取代傳統密碼，降低帳號盜用風險。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：台灣遊戲平台帳號安全合規門檻提升，預計未來申請數產署遊戲研發投資抵減或政府補助時，資安認證將成必要條件。若公司帳號系統仍使用傳統密碼登入，現在是評估 FIDO 導入時程的好機會。</div>
+      <div class="footer-meta">
+        <span>2026-10-29</span>
+        <span class="sep">·</span>
+        <span>工商時報</span>
+        <span class="sep">·</span>
+        <a href="https://www.ctee.com.tw/news/20261102700988-431204" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">台灣半導體 2026 年產值估 9.5～9.7 兆元，2027 年目標 11.8 兆元，AI 算力需求領軍</div>
+      <div class="summary">工研院預估 2026 年台灣半導體產值達 9.7 兆元（年增 49.7%），鈊創董事長盧超群同期估約 9.5 兆元。外資指出台積電 A14 製程設備投資超預期，2027 年資本支出可能上看 900 億美元；CoWoS、SoIC 先進封裝及 CPO 技術需求成長，帶動漢唐、帆宣等設備廠商訂單。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：AI 算力高速擴張推升整體科技業薪酬，間接影響遊戲業招募競爭力。長期看，台積電 A14 晶片將帶動行動平台 AI 算力大幅提升，未來手遊可在端側實現更複雜的 AI NPC 與個人化體驗——現在可預先規劃相關遊戲設計方向。</div>
+      <div class="footer-meta">
+        <span>2026-12-04</span>
+        <span class="sep">·</span>
+        <span>聯合新聞網</span>
+        <span class="sep">·</span>
+        <a href="https://money.udn.com/money/story/10869/9870045" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">數位發展部辦全國資訊主管聯席會，約 180 人研討公部門 AI 治理框架</div>
+      <div class="summary">數位發展部於 2026 年 12 月 8 日舉辦全國資訊主管聯席會，約 180 位政府機關資訊主管出席，主題為智慧政府建設與公部門 AI 運用及治理框架。數發部推動政府機關 AI 工具標準化與資安合規。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：政府 AI 採購與合規框架加速成形，意味台灣公部門對 AI 工具開放程度持續提升。對遊戲產業的直接影響有限，但可關注數發部後續是否有 AI 輔助創作或遊戲教育補助計畫的配套政策。</div>
+      <div class="footer-meta">
+        <span>2026-12-08</span>
+        <span class="sep">·</span>
+        <span>ContentPlatform</span>
+        <span class="sep">·</span>
+        <a href="https://www.contentplatform.info/articles/608658/%E6%95%B8%E7%99%BC%E9%83%A8%E8%BE%A6%E5%85%A8%E5%9C%8B%E8%B3%87%E8%A8%8A%E4%B8%BB%E7%AE%A1%E8%81%AF%E5%B8%AD%E6%9C%83%E3%80%80%E7%B4%84180%E4%BA%BA%E7%A0%94%E8%A8%8E%E5%85%AC%E9%83%A8%E9%96%80ai/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2>國際 <span class="count" data-count="intl">6 則</span></h2>
+  <div class="news-list" data-region="intl">
+    <article id="must-1" data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">OpenAI、Anthropic 未發布模型發現 ECC 橢圓曲線加密數學弱點，Google 建議遷移 P-256</div>
+      <div class="orig-title">OpenAI and Anthropic AI Models Found P-256 Crypto Flaws</div>
+      <div class="summary">12 月 8 日，OpenAI 與 Anthropic 公開表示其未發布的 AI 模型在數學層面發現橢圓曲線加密（ECC）弱點，涉及 P-256 密鑰，且無需量子電腦即可利用。Google 同步建議網站運營商考慮從 ECDSA P-256 遷移。Anthropic 已宣布禁止用戶透過 AI 開發針對廣泛使用加密技術的攻擊手法。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：若 ECC P-256 弱點被數學界確認，全球 HTTPS、區塊鏈錢包及遊戲帳號驗證系統均受影響。手遊公司需盤點登入驗證、內購支付及含 NFT/加密貨幣功能的加密套件是否使用 P-256，並評估遷移時程。現階段可先要求技術團隊出具加密套件清單。</div>
+      <div class="footer-meta">
+        <span>2026-12-08</span>
+        <span class="sep">·</span>
+        <span>AI Weekly / BleepingComputer</span>
+        <span class="sep">·</span>
+        <a href="https://aiweekly.co/alerts/openai-and-anthropic-ai-models-found-p-256-crypto-flaws" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article id="must-2" data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">韓國手遊 IAP 市場 2026 前三季年跌 7%，NCSOFT 大崩 52%、Netmarble 跌 33%，Nexon 逆市升 14%</div>
+      <div class="orig-title">Weekly Gaming Reports Recap: Korean Mobile IAP Revenue Q1-Q3 2026 (Sensor Tower)</div>
+      <div class="summary">Sensor Tower 數據顯示韓國手遊市場 IAP 收入前三季約 49 億美元（年跌約 7%），但每次下載收入創新高，代表付費玩家更少但每人花費更多。Nexon（+14%）逆市成長，NCSOFT（-52%）與 Netmarble（-33%）大幅縮水，Com2uS 持平。NCSoft AION 2 全球版（PC）10 月在 Steam 上線，與韓服獨立運作。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：韓國市場頭部集中趨勢明顯，強 IP 大作（如 Nexon 旗下作品）能逆風生存，長尾遊戲快速流失。NCSOFT 大規模縮水後，其在日韓市場的存在感下滑，可觀察是否形成台灣廠商切入的空間。另外付費玩家結構改變（少人多花）對課金設計與 VIP 策略有直接參考價值。</div>
+      <div class="footer-meta">
+        <span>2026-12-04</span>
+        <span class="sep">·</span>
+        <span>Game Dev Reports (Sensor Tower)</span>
+        <span class="sep">·</span>
+        <a href="https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-november-6b4" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">美中科技貿易：停戰協議延至 G20 前（1 月 10 日到期），晶片管制同步加碼</div>
+      <div class="orig-title">Trump-Xi Truce Extension Forecast Amid Tighter Chip Controls</div>
+      <div class="summary">美中關稅停戰協議將於 2027 年 1 月 10 日到期，市場預期在 12 月 14-15 日邁阿密 G20 峰會後延續。BIS 強化對中國取得先進 AI 算力的管控，並轉向更積極的執法姿態；北京以高性能機器人出口管制（12 月 29 日起）反制，並頒布六項法令懲罰遵守美方出口管制的組織。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：台灣遊戲公司若使用中國雲端服務、伺服器或前沿 AI API（特別是涉及算力的服務），需評估合規風險。美方收緊前沿 AI 模型的第三方取得限制，可能影響台灣廠商長期調用部分美國 AI 模型的授權，建議盤點現有 AI 工具鏈的合規狀態。</div>
+      <div class="footer-meta">
+        <span>2026-12-07</span>
+        <span class="sep">·</span>
+        <span>Chip Dispatch / Modern Diplomacy</span>
+        <span class="sep">·</span>
+        <a href="https://chipdispatch.com/articles/forecast-trump-xi-truce-extension-as-chip-controls-tighten" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">12 月 AI 模型競賽：Google Gemini 4 Live 上線，Anthropic Claude 5.6 因安全分類器延後</div>
+      <div class="orig-title">December AI Model Race: Anthropic, Google, xAI, DeepSeek, OpenAI, and Zhipu to Launch New Models</div>
+      <div class="summary">12 月各大 AI 廠商密集發布：Google 推出 Gemini 4 Live（含即時翻譯功能）；Anthropic 確認 Claude Sonnet 5.6 / Opus 5.6（200 萬 token 上下文視窗）因安全分類器改善需延後全量釋出；OpenAI GPT-6.3 Astra 仍在用戶 beta 階段；xAI、DeepSeek 均有計畫在月底前上線新模型。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：200 萬 token 超長上下文視窗一旦落地，可一次處理整個遊戲設計文件庫或玩家行為日誌，對企劃工作流有實質幫助。Gemini 4 Live 即時翻譯直接可用於海外市場本地化作業的初稿生成。建議持續追蹤 Anthropic 安全分類器進度，以便決定工具鏈切換時機。</div>
+      <div class="footer-meta">
+        <span>2026-12-08</span>
+        <span class="sep">·</span>
+        <span>KuCoin News</span>
+        <span class="sep">·</span>
+        <a href="https://www.kucoin.com/news/flash/december-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">OpenAI 未發布模型推翻半世紀數學難題「光滑四維龐加萊猜想」</div>
+      <div class="orig-title">OpenAI says unreleased AI model disproved the smooth four-dimensional Poincaré conjecture</div>
+      <div class="summary">OpenAI 表示其一款未公開的 AI 模型在數學上推翻了「光滑四維龐加萊猜想」（smooth 4D Poincaré conjecture），此問題已開放逾半世紀。外部數學家仍在確認結果，OpenAI 尚未公開該模型細節。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：若成果被確認，代表 AI 推理能力已達專業數學研究級別，是重要能力突破指標。對遊戲企劃的直接影響有限，但顯示 AI 自主科研加速——未來 AI 協助進行數值平衡、玩家行為預測等邏輯推演工作的能力將持續進化，值得長期追蹤。</div>
+      <div class="footer-meta">
+        <span>2026-12-08</span>
+        <span class="sep">·</span>
+        <span>Milk Road AI</span>
+        <span class="sep">·</span>
+        <a href="https://x.com/MilkRoadAI/status/2130079390939926561" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">騰訊 Q3 國際遊戲收入年跌 9%，同期宣布 10 億人民幣投資「金鏟鏟之戰」電競生態</div>
+      <div class="orig-title">Tencent Q3 international games revenue down 9%; commits 1B RMB to Golden Spatula esports</div>
+      <div class="summary">騰訊 Q3 國際遊戲收入以人民幣計年跌 9%，Sony 同期公布 GTA VI 首四天吸引超過 3,900 萬 PS5 玩家。另騰訊宣布未來三年投入 10 億人民幣（約 1.4 億美元）發展「金鏟鏟之戰」自走棋品牌及電競體系，MoreFun 工作室同時公布 2027 年《The Hidden Ones》格鬥遊戲電競賽事（獎金池逾 315 萬美元）。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：騰訊在海外手遊受壓，可能加速在日韓及東南亞尋求本土合作伙伴。自走棋品類的大規模電競化投資值得觀察，此品類競技化能否在台灣市場複製？同時 GTA VI 首週數據顯示 AAA 主機大作仍是吸金主力，對手遊市場形成一定排擠效應。</div>
+      <div class="footer-meta">
+        <span>2026-12-08</span>
+        <span class="sep">·</span>
+        <span>Prompted Portfolio / Esports Radar</span>
+        <span class="sep">·</span>
+        <a href="https://promptedportfolio.substack.com/p/tencent-games-tcehy-leads-at-home" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="page-footer">
+  <p><strong>篩選準則</strong>：結構變化 &gt; 單一事件 · 原始資料 &gt; 二手報導 · 與你工作相關 &gt; 一般熱度 · 避開紅媒（人民日報／新華社／環球時報／大公文匯等）與純口水新聞。</p>
+</footer>
+
+</div>
+
+<div class="toast" id="toast">已複製到剪貼簿</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
