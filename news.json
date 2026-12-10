@@ -1,124 +1,164 @@
 {
-  "date": "2026-12-08",
-  "weekday": "週二",
+  "date": "2026-12-09",
+  "weekday": "週三",
   "must_read": [
-    {
-      "title": "OpenAI、Anthropic 未發布模型發現 ECC 加密弱點",
-      "hint": "橢圓曲線加密可能在無量子電腦情況下被破解，遊戲帳號與支付系統面臨安全審查需求",
-      "article_id": "must-1"
-    },
-    {
-      "title": "韓國手遊 IAP 年跌 7%，NCSOFT 崩跌 52%",
-      "hint": "市場頭部集中加劇，Nexon 逆市成長 14%，強 IP 大作才能撐住",
-      "article_id": "must-2"
-    },
-    {
-      "title": "香港虛擬資產服務法草案完成首讀，SFC 發牌擴四類業務",
-      "hint": "含數位資產功能的遊戲若以香港為市場，現在起需確認合規範疇",
-      "article_id": "must-3"
-    }
+    { "title": "Google Gemini 企業代理全球開放，整合 Claude 與 OpenAI 模型", "hint": "AI 工作平台版圖重組，企業可在同一介面跨廠商調用模型", "article_id": "must-1" },
+    { "title": "騰訊追加 €4.48 億投資育碧，持股升至 29.56%", "hint": "大廠整合不斷深化，育碧未來 IP 策略受騰訊影響的賭注加碼", "article_id": "must-2" },
+    { "title": "美商務部新規：第三國資料中心購買 Nvidia 晶片須申請出口許可", "hint": "AI 算力供應鏈遭鎖死，全球遊戲與 AI 開發的雲端部署成本恐上升", "article_id": "must-3" }
   ],
   "tw": [
     {
-      "id": "must-3",
-      "category": "strategy",
-      "title": "香港《2026 年虛擬資產服務法例修訂》草案立法首讀，SFC 發牌新增四類業務",
-      "summary": "香港政府 11 月 20 日刊憲《2026 年虛擬資產服務（修訂）條例草案》，12 月 2 日完成立法會首讀。草案新增加密貨幣經紀、投資顧問、資產管理及託管四類業務均須向證監會（SFC）取得牌照或完成註冊；受金管局監管的銀行若提供虛擬資產服務同樣須向 SFC 登記。現有 13 家持牌虛擬資產交易平台已在既有框架下運作。",
-      "impact": "對你的意義：台灣手遊公司若旗下產品含虛擬貨幣兌換、鏈上資產或 NFT 功能並以香港玩家為目標市場，現需確認是否觸及四類新監管範疇。SFC 框架收緊將提升合規成本，但制度化後香港市場可預期性反而提高，早做合規評估可搶先佈局。",
-      "date": "2026-12-02",
-      "source": "動區動趨 BlockTempo",
-      "link": "https://www.blocktempo.com/hong-kong-virtual-asset-services-bill-four-categories-registration/"
-    },
-    {
+      "id": "tw-1",
       "category": "work",
-      "title": "台灣 4 家遊戲業者完成 FIDO 無密碼驗證，產業資安門檻正式提升",
-      "summary": "台灣遊戲產業振興會在數位產業署指導下，宇峻奧汀、奇換橘子、鈊象電子、昱泉國際四家業者完成 FIDO 無密碼身分驗證場域驗證，於 10 月 29 日正式對外發表。FIDO 驗證可取代傳統密碼，降低帳號盜用風險。",
-      "impact": "對你的意義：台灣遊戲平台帳號安全合規門檻提升，預計未來申請數產署遊戲研發投資抵減或政府補助時，資安認證將成必要條件。若公司帳號系統仍使用傳統密碼登入，現在是評估 FIDO 導入時程的好機會。",
-      "date": "2026-10-29",
-      "source": "工商時報",
-      "link": "https://www.ctee.com.tw/news/20261102700988-431204"
+      "title": "金管會公布 116 年度金檢重點：首度納入 AI 管理與虛擬資產防詐",
+      "summary": "金管會針對 11 個業別、111 個項目訂定 2027 年金融檢查重點，新增 AI 系統管理規範與虛擬資產跨機構防詐聯防機制，為台灣金融監管首次明文要求 AI 治理。",
+      "impact": "對你的意義：AI 工具在金融合規場景的規範起點確立，若未來遊戲點數或虛擬貨幣支付整合金融機構，AI 相關合規要求將直接影響介接成本與審查流程，宜提前了解框架。",
+      "date": "2026-12-09",
+      "source": "商傳媒",
+      "link": "https://sunmedia.tw/news/Industry-information/1796769915-%E9%87%91%E7%AE%A1%E6%9C%83%E5%85%AC%E5%B8%83116%E5%B9%B4%E5%BA%A6%E9%87%91%E6%AA%A2%E9%87%8D%E9%BB%9E%E3%80%80%E6%96%B0%E5%A2%9EAI%E7%AE%A1%E7%90%86%E8%88%87%E8%99%9B%E6%93%AC%E8%B3%87%E7%94%A2%E9%98%B2%E8%A9%90%E8%81%AF%E9%98%B2",
+      "link_text": "原文連結"
     },
     {
+      "id": "tw-2",
       "category": "industry",
-      "title": "台灣半導體 2026 年產值估 9.5～9.7 兆元，2027 年目標 11.8 兆元，AI 算力需求領軍",
-      "summary": "工研院預估 2026 年台灣半導體產值達 9.7 兆元（年增 49.7%），鈊創董事長盧超群同期估約 9.5 兆元。外資指出台積電 A14 製程設備投資超預期，2027 年資本支出可能上看 900 億美元；CoWoS、SoIC 先進封裝及 CPO 技術需求成長，帶動漢唐、帆宣等設備廠商訂單。",
-      "impact": "對你的意義：AI 算力高速擴張推升整體科技業薪酬，間接影響遊戲業招募競爭力。長期看，台積電 A14 晶片將帶動行動平台 AI 算力大幅提升，未來手遊可在端側實現更複雜的 AI NPC 與個人化體驗——現在可預先規劃相關遊戲設計方向。",
-      "date": "2026-12-04",
-      "source": "聯合新聞網",
-      "link": "https://money.udn.com/money/story/10869/9870045"
+      "title": "香港 SFC 虛擬資產服務立法草案完成二讀，擴大經紀、顧問、託管監管",
+      "summary": "香港財政科技及庫務局局長陳茂波於 12 月 2 日動議虛擬資產服務立法草案二讀，草案將經紀商、投資顧問、資產管理及託管四類業務納入 SFC 牌照或登記要求，受 HKMA 監管的銀行亦需向 SFC 登記。",
+      "impact": "對你的意義：香港持續建構最完整的亞洲虛擬資產監管框架，若台廠規劃以香港為海外發行基地，需預估未來 NFT 或代幣化遊戲資產的額外合規成本與審查時程。",
+      "date": "2026-12-02",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/11/20/hong-kong-moves-to-extend-crypto-licensing-rules-to-brokers-advisers-and-custodians",
+      "link_text": "原文連結"
     },
     {
+      "id": "tw-3",
       "category": "strategy",
-      "title": "數位發展部辦全國資訊主管聯席會，約 180 人研討公部門 AI 治理框架",
-      "summary": "數位發展部於 2026 年 12 月 8 日舉辦全國資訊主管聯席會，約 180 位政府機關資訊主管出席，主題為智慧政府建設與公部門 AI 運用及治理框架。數發部推動政府機關 AI 工具標準化與資安合規。",
-      "impact": "對你的意義：政府 AI 採購與合規框架加速成形，意味台灣公部門對 AI 工具開放程度持續提升。對遊戲產業的直接影響有限，但可關注數發部後續是否有 AI 輔助創作或遊戲教育補助計畫的配套政策。",
-      "date": "2026-12-08",
-      "source": "ContentPlatform",
-      "link": "https://www.contentplatform.info/articles/608658/%E6%95%B8%E7%99%BC%E9%83%A8%E8%BE%A6%E5%85%A8%E5%9C%8B%E8%B3%87%E8%A8%8A%E4%B8%BB%E7%AE%A1%E8%81%AF%E5%B8%AD%E6%9C%83%E3%80%80%E7%B4%84180%E4%BA%BA%E7%A0%94%E8%A8%8E%E5%85%AC%E9%83%A8%E9%96%80ai/"
+      "title": "SEMI 總裁：台灣半導體供應鏈至 2029 年仍供不應求，AI 算力主軸不動搖",
+      "summary": "SEMI 台灣區總裁曹世綸 11 月底表示，AI 算力需求強勁使台灣半導體在 2028—2029 年持續緊俏，短期內無主要業者下修展望；台積電 CoWoS 先進封裝產能預計 2026 年底前擴增至每月 50,000 片以上。",
+      "impact": "對你的意義：雲端推理（cloud inference）資源在未來 2—3 年仍昂貴且稀缺，依賴大型語言模型的遊戲 AI 功能短期難以低成本大量部署，產品設計應預留算力成本緩衝。",
+      "date": "2026-11-23",
+      "source": "中時電子報",
+      "link": "https://www.chinatimes.com/realtimenews/20261123003763-260410",
+      "link_text": "原文連結"
+    },
+    {
+      "id": "tw-4",
+      "category": "work",
+      "title": "台灣遊戲業推動 FIDO 無密碼驗證，四家業者完成場域驗證",
+      "summary": "台灣遊戲產業振興會在數位產業署指導下，宇峻奧汀、奇換橘子、鈊象電子、昱泉國際四家業者完成 FIDO 無密碼驗證場域部署，成果於 10 月底資訊月發表。",
+      "impact": "對你的意義：FIDO 成為台灣遊戲業資安合規新基準，若產品規劃涉及帳號系統或政府 B2B 合作，提早熟悉 FIDO 架構可縮短未來導入時程與降低審查摩擦。",
+      "date": "近期",
+      "source": "Yahoo! 新聞",
+      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E9%81%8A%E6%88%B2%E7%94%A2%E6%A5%AD%E6%94%9C%E6%89%8Bsig-%E6%8E%A8%E5%8B%95%E6%95%B8%E4%BD%8D%E4%BF%A1%E4%BB%BB%E8%90%BD%E5%9C%B0%E6%87%89%E7%94%A8-111047799.html",
+      "link_text": "原文連結"
+    },
+    {
+      "id": "tw-5",
+      "category": "industry",
+      "title": "台灣遊戲產值突破 750 億，數發部四方向扶植獨立開發商",
+      "summary": "台灣遊戲產業年產值已突破新台幣 750 億元，數位產業署規劃從補助、投資、國際推廣、平台整合四個方向加速獨立遊戲產業化，每年補助 8 家業者、每家約 130 萬元。",
+      "impact": "對你的意義：政策資金雖小，但訊號意義大——數發部積極扶植本土 IP 生態，若公司有意投件，現在是摸清補助資格與評選標準的時機，尤其是具國際化潛力的 IP。",
+      "date": "近期",
+      "source": "自由財經",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/4809617",
+      "link_text": "原文連結"
     }
   ],
   "intl": [
     {
       "id": "must-1",
-      "category": "strategy",
-      "title": "OpenAI、Anthropic 未發布模型發現 ECC 橢圓曲線加密數學弱點，Google 建議遷移 P-256",
-      "orig_title": "OpenAI and Anthropic AI Models Found P-256 Crypto Flaws",
-      "summary": "12 月 8 日，OpenAI 與 Anthropic 公開表示其未發布的 AI 模型在數學層面發現橢圓曲線加密（ECC）弱點，涉及 P-256 密鑰，且無需量子電腦即可利用。Google 同步建議網站運營商考慮從 ECDSA P-256 遷移。Anthropic 已宣布禁止用戶透過 AI 開發針對廣泛使用加密技術的攻擊手法。",
-      "impact": "對你的意義：若 ECC P-256 弱點被數學界確認，全球 HTTPS、區塊鏈錢包及遊戲帳號驗證系統均受影響。手遊公司需盤點登入驗證、內購支付及含 NFT/加密貨幣功能的加密套件是否使用 P-256，並評估遷移時程。現階段可先要求技術團隊出具加密套件清單。",
-      "date": "2026-12-08",
-      "source": "AI Weekly / BleepingComputer",
-      "link": "https://aiweekly.co/alerts/openai-and-anthropic-ai-models-found-p-256-crypto-flaws"
+      "category": "work",
+      "title": "Google Gemini 企業代理全球開放，整合 Claude 與 OpenAI 模型",
+      "orig_title": "Google opens Gemini agent to all businesses, with Claude models inside",
+      "summary": "Google 於 12 月 9 日起全面開放 Gemini 企業代理，管理員可在同一代理介面整合 Anthropic Claude Opus 5.5、Claude Sonnet 5.5，OpenAI 模型則預計下週上線預覽版。",
+      "impact": "對你的意義：單一企業 AI 代理平台開始支援多廠商模型，代表未來工作流程可依任務挑選最強模型、不必鎖定單一供應商；現在值得測試 Gemini + Claude 的組合是否能提升遊戲文案、設計迭代效率。",
+      "date": "2026-12-09",
+      "source": "techi.com",
+      "link": "https://www.techi.com/google-gemini-agent-global-rollout-claude-openai-models/",
+      "link_text": "原文連結"
     },
     {
       "id": "must-2",
       "category": "industry",
-      "title": "韓國手遊 IAP 市場 2026 前三季年跌 7%，NCSOFT 大崩 52%、Netmarble 跌 33%，Nexon 逆市升 14%",
-      "orig_title": "Weekly Gaming Reports Recap: Korean Mobile IAP Revenue Q1-Q3 2026 (Sensor Tower)",
-      "summary": "Sensor Tower 數據顯示韓國手遊市場 IAP 收入前三季約 49 億美元（年跌約 7%），但每次下載收入創新高，代表付費玩家更少但每人花費更多。Nexon（+14%）逆市成長，NCSOFT（-52%）與 Netmarble（-33%）大幅縮水，Com2uS 持平。NCSoft AION 2 全球版（PC）10 月在 Steam 上線，與韓服獨立運作。",
-      "impact": "對你的意義：韓國市場頭部集中趨勢明顯，強 IP 大作（如 Nexon 旗下作品）能逆風生存，長尾遊戲快速流失。NCSOFT 大規模縮水後，其在日韓市場的存在感下滑，可觀察是否形成台灣廠商切入的空間。另外付費玩家結構改變（少人多花）對課金設計與 VIP 策略有直接參考價值。",
-      "date": "2026-12-04",
-      "source": "Game Dev Reports (Sensor Tower)",
-      "link": "https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-november-6b4"
+      "title": "騰訊追加 €4.48 億投資育碧 Vantage Studios，持股升至 29.56%",
+      "orig_title": "Tencent signs binding deal to invest €448M more in Ubisoft's Vantage Studios, raising stake to 29.56%",
+      "summary": "騰訊簽署具約束力協議，向育碧旗下 Vantage Studios 追加投資 €4.48 億，持股比例升至 29.56%，距 30% 的控制關卡僅一步之遙。",
+      "impact": "對你的意義：騰訊持續鞏固對育碧的控制力，若未來 IP 授權或聯名合作牽涉育碧 IP（育碧在東南亞與台灣仍有活躍粉絲群），需預期決策鏈將更多受騰訊偏好影響，合約談判彈性可能下降。",
+      "date": "2026-12-09",
+      "source": "Gaming Route",
+      "link": "https://gamingroute.com/gaming-news-today-december-9-2026/",
+      "link_text": "原文連結"
     },
     {
+      "id": "must-3",
       "category": "strategy",
-      "title": "美中科技貿易：停戰協議延至 G20 前（1 月 10 日到期），晶片管制同步加碼",
-      "orig_title": "Trump-Xi Truce Extension Forecast Amid Tighter Chip Controls",
-      "summary": "美中關稅停戰協議將於 2027 年 1 月 10 日到期，市場預期在 12 月 14-15 日邁阿密 G20 峰會後延續。BIS 強化對中國取得先進 AI 算力的管控，並轉向更積極的執法姿態；北京以高性能機器人出口管制（12 月 29 日起）反制，並頒布六項法令懲罰遵守美方出口管制的組織。",
-      "impact": "對你的意義：台灣遊戲公司若使用中國雲端服務、伺服器或前沿 AI API（特別是涉及算力的服務），需評估合規風險。美方收緊前沿 AI 模型的第三方取得限制，可能影響台灣廠商長期調用部分美國 AI 模型的授權，建議盤點現有 AI 工具鏈的合規狀態。",
-      "date": "2026-12-07",
-      "source": "Chip Dispatch / Modern Diplomacy",
-      "link": "https://chipdispatch.com/articles/forecast-trump-xi-truce-extension-as-chip-controls-tighten"
+      "title": "美商務部新規：第三國資料中心須取得出口許可才能購買 Nvidia 等 AI 晶片",
+      "orig_title": "US Commerce Dept. new rules require data centre operators in third countries to get export license to purchase Nvidia and other US AI chips",
+      "summary": "美國商務部宣布新出口管制規則，要求馬來西亞等第三國資料中心業者在採購 Nvidia 及其他美國 AI 晶片前須取得出口許可，目的是堵截中國企業透過第三國迂迴取得算力的渠道。",
+      "impact": "對你的意義：東南亞原是繞過 AI 晶片禁令的熱門替代方案，此舉直接封堵；未來依賴第三方 AI 雲端算力的遊戲 AI 功能，成本與交期將更加不確定，需提早評估算力採購策略與備案方案。",
+      "date": "2026-11-28",
+      "source": "WSWS",
+      "link": "https://www.wsws.org/en/articles/2026/11/28/ojpy-n28.html",
+      "link_text": "原文連結"
     },
     {
-      "category": "industry",
-      "title": "12 月 AI 模型競賽：Google Gemini 4 Live 上線，Anthropic Claude 5.6 因安全分類器延後",
-      "orig_title": "December AI Model Race: Anthropic, Google, xAI, DeepSeek, OpenAI, and Zhipu to Launch New Models",
-      "summary": "12 月各大 AI 廠商密集發布：Google 推出 Gemini 4 Live（含即時翻譯功能）；Anthropic 確認 Claude Sonnet 5.6 / Opus 5.6（200 萬 token 上下文視窗）因安全分類器改善需延後全量釋出；OpenAI GPT-6.3 Astra 仍在用戶 beta 階段；xAI、DeepSeek 均有計畫在月底前上線新模型。",
-      "impact": "對你的意義：200 萬 token 超長上下文視窗一旦落地，可一次處理整個遊戲設計文件庫或玩家行為日誌，對企劃工作流有實質幫助。Gemini 4 Live 即時翻譯直接可用於海外市場本地化作業的初稿生成。建議持續追蹤 Anthropic 安全分類器進度，以便決定工具鏈切換時機。",
-      "date": "2026-12-08",
-      "source": "KuCoin News",
-      "link": "https://www.kucoin.com/news/flash/december-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models"
+      "id": "intl-1",
+      "category": "strategy",
+      "title": "美中貿易休戰再延兩個月，關鍵礦物豁免與反制裁暫停延至 2027 年 1 月",
+      "orig_title": "US and China Extend Trade Truce by Two Months, Pushing Deadline to January 10, 2027",
+      "summary": "美中雙方同意將貿易休戰延長至 2027 年 1 月 10 日，中國維持對特定關鍵礦物的出口豁免，並暫停對 11 家美企的反制裁措施，同時雙方正安排川普—習近平於 12 月中旬進行峰會。",
+      "impact": "對你的意義：短期內中美貿易衝突溫和，對台灣出口壓力略有緩解；但 1 月截止期仍是懸刀，若談判破裂，稀土與礦物斷供恐衝擊硬體供應鏈，硬體遊戲周邊廠商需保持備貨緩衝。",
+      "date": "2026-11-09",
+      "source": "NewsLantern",
+      "link": "https://newslantern.com/news/23620/2026-11-09/us-and-china-extend-trade-truce-by-two-months-pushing-deadline-to",
+      "link_text": "原文連結"
     },
     {
+      "id": "intl-2",
       "category": "industry",
-      "title": "OpenAI 未發布模型推翻半世紀數學難題「光滑四維龐加萊猜想」",
-      "orig_title": "OpenAI says unreleased AI model disproved the smooth four-dimensional Poincaré conjecture",
-      "summary": "OpenAI 表示其一款未公開的 AI 模型在數學上推翻了「光滑四維龐加萊猜想」（smooth 4D Poincaré conjecture），此問題已開放逾半世紀。外部數學家仍在確認結果，OpenAI 尚未公開該模型細節。",
-      "impact": "對你的意義：若成果被確認，代表 AI 推理能力已達專業數學研究級別，是重要能力突破指標。對遊戲企劃的直接影響有限，但顯示 AI 自主科研加速——未來 AI 協助進行數值平衡、玩家行為預測等邏輯推演工作的能力將持續進化，值得長期追蹤。",
-      "date": "2026-12-08",
-      "source": "Milk Road AI",
-      "link": "https://x.com/MilkRoadAI/status/2130079390939926561"
+      "title": "Anthropic 宣布延遲下一代前沿模型預訓練至少六週，起跑推遲至 1 月",
+      "orig_title": "Anthropic delays pretraining its next frontier model by at least six weeks, pushing start from November to January",
+      "summary": "Anthropic 宣佈將下一代前沿模型的預訓練開始時間從 11 月推遲至少六週，改為 1 月啟動，原因尚未對外說明，外部推測與安全評估程序有關。",
+      "impact": "對你的意義：Anthropic 新模型發布時程延後，意味下一代 Claude 能力升級可能要等到 2027 年中才落地；若你的 AI 功能規劃依賴最新 Claude 模型能力，對外承諾的時程需向後調整。",
+      "date": "近期",
+      "source": "editorialge.com",
+      "link": "https://editorialge.com/anthropic-openai-pacing-november-2026/",
+      "link_text": "原文連結"
     },
     {
+      "id": "intl-3",
+      "category": "strategy",
+      "title": "OpenAI 與 Anthropic 聯合聲明：前沿模型測試發現密碼學弱點，2027 上半年轉向後量子標準",
+      "orig_title": "Anthropic and OpenAI to move to post-quantum cryptography standards after frontier model evals expose mathematical weaknesses",
+      "summary": "Anthropic 與 OpenAI 於 12 月 3 日聯合聲明，兩家公司對未發布前沿模型的安全評估發現現有加密演算法的數學弱點，雙方承諾在 2027 年上半年前完成向後量子密碼學（PQC）標準的轉移。",
+      "impact": "對你的意義：這是 AI 公司首次因模型能力直接驅動全產業加密基礎設施升級；若遊戲後端使用 RSA 或 ECC 等傳統加密保護玩家資料與金流，宜開始評估遷移時程，避免成為資安落後方。",
+      "date": "2026-12-03",
+      "source": "editorialge.com",
+      "link": "https://editorialge.com/anthropic-openai-pacing-november-2026/",
+      "link_text": "原文連結"
+    },
+    {
+      "id": "intl-4",
       "category": "industry",
-      "title": "騰訊 Q3 國際遊戲收入年跌 9%，同期宣布 10 億人民幣投資「金鏟鏟之戰」電競生態",
-      "orig_title": "Tencent Q3 international games revenue down 9%; commits 1B RMB to Golden Spatula esports",
-      "summary": "騰訊 Q3 國際遊戲收入以人民幣計年跌 9%，Sony 同期公布 GTA VI 首四天吸引超過 3,900 萬 PS5 玩家。另騰訊宣布未來三年投入 10 億人民幣（約 1.4 億美元）發展「金鏟鏟之戰」自走棋品牌及電競體系，MoreFun 工作室同時公布 2027 年《The Hidden Ones》格鬥遊戲電競賽事（獎金池逾 315 萬美元）。",
-      "impact": "對你的意義：騰訊在海外手遊受壓，可能加速在日韓及東南亞尋求本土合作伙伴。自走棋品類的大規模電競化投資值得觀察，此品類競技化能否在台灣市場複製？同時 GTA VI 首週數據顯示 AAA 主機大作仍是吸金主力，對手遊市場形成一定排擠效應。",
-      "date": "2026-12-08",
-      "source": "Prompted Portfolio / Esports Radar",
-      "link": "https://promptedportfolio.substack.com/p/tencent-games-tcehy-leads-at-home"
+      "title": "米哈遊 Petit Planet 與 Star Valley 同日上線，搶攻生活模擬遊戲市場",
+      "orig_title": "miHoYo launches Petit Planet and Star Valley on PC and mobile, December 4",
+      "summary": "米哈遊旗下兩款新作 Petit Planet（PC / 行動版）與 Star Valley（PC / iOS / Android）於 12 月 4 日同步上線，兩者皆屬休閒生活模擬類型，Petit Planet 預計 2027 年登陸 Nintendo Switch 2。",
+      "impact": "對你的意義：米哈遊首次同時發布兩款非戰鬥核心的輕量手遊，代表其在競逐更廣泛用戶基礎；若你的產品定位為休閒，台灣輕度玩家注意力將被分流，需評估差異化定位與上市時間窗口。",
+      "date": "2026-12-04",
+      "source": "Gaming Route",
+      "link": "https://gamingroute.com/gaming-news-today-december-9-2026/",
+      "link_text": "原文連結"
+    },
+    {
+      "id": "intl-5",
+      "category": "industry",
+      "title": "Bandai Namco 關閉 Reflector Entertainment，失利兩年即清算",
+      "orig_title": "Bandai Namco shuts down developer Reflector Entertainment two years after failed launch of Unknown 9: Awakening",
+      "summary": "Bandai Namco 宣佈關閉旗下工作室 Reflector Entertainment，距其代表作《Unknown 9: Awakening》失利發布僅兩年，工作室成員裁員細節尚未對外公佈。",
+      "impact": "對你的意義：大型發行商對失敗 IP 的容忍度顯著下降，兩年即清算的速度說明 AA 規模工作室若初作失敗幾乎無翻身空間；與大型發行商談授權或共同開發時，需更謹慎評估 IP 風險條款與退出機制。",
+      "date": "近期",
+      "source": "Gaming Route",
+      "link": "https://gamingroute.com/gaming-news-today-december-9-2026/",
+      "link_text": "原文連結"
     }
   ]
 }
