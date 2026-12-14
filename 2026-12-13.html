@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="brief-date" content="2026-12-13">
+<title>每日新聞 Brief · 2026-12-13</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+<nav class="date-nav" aria-label="日期切換">
+  <a class="date-btn" id="prev-day" href="#" title="前一天">◀</a>
+  <select class="date-select" id="date-select" aria-label="選擇日期">
+    <option value="2026-12-13">2026-12-13（週日）</option>
+  </select>
+  <a class="date-btn" id="next-day" href="#" title="後一天">▶</a>
+  <a class="date-btn latest-btn" href="./" title="跳到最新">🏠 最新</a>
+</nav>
+
+<header>
+  <h1>每日新聞 Brief</h1>
+  <div class="meta-line">
+    <span class="pill" id="current-date-pill">涵蓋日期：2026-12-13（週日）</span>
+    <span>更新：2026-12-14</span>
+    <span id="totals">台港澳 4 則 · 國際 7 則</span>
+  </div>
+</header>
+
+<section class="must-read">
+  <div class="must-read-title">🎯 今日必看 · 3 則</div>
+  <div class="must-read-grid">
+    <a class="must-read-item" href="#must-1">
+      <span class="num">01</span>
+      <span class="must-title">OpenAI GPT-6.3 Astra 正式上線，任務成本降最多 51%</span>
+      <span class="must-hint">AI 工作流工具升級，現在就能直接切換使用</span>
+    </a>
+    <a class="must-read-item" href="#must-2">
+      <span class="num">02</span>
+      <span class="must-title">台灣研議擴大 AI 晶片出口管制，含雲端算力租用</span>
+      <span class="must-hint">影響台廠 AI 供應鏈與出海合規成本的政策變化</span>
+    </a>
+    <a class="must-read-item" href="#must-3">
+      <span class="num">03</span>
+      <span class="must-title">騰訊簽約 €4.48 億增持 Ubisoft，持股升至 29.56%</span>
+      <span class="must-hint">全球遊戲產業整合加速，IP 授權談判格局改變</span>
+    </a>
+  </div>
+</section>
+
+<div class="filters">
+  <button class="chip active" data-filter="all">全部 <span class="chip-count">11</span></button>
+  <button class="chip" data-filter="work">🎯 工作直擊 <span class="chip-count">1</span></button>
+  <button class="chip" data-filter="industry">📊 產業視野 <span class="chip-count">4</span></button>
+  <button class="chip" data-filter="strategy">🌏 策略背景 <span class="chip-count">6</span></button>
+  <input type="search" class="search-input" placeholder="搜尋標題或摘要…" id="search">
+  <div class="legend">
+    <span>🎯 工作直擊</span>
+    <span>📊 產業視野</span>
+    <span>🌏 策略背景</span>
+  </div>
+</div>
+
+<main>
+
+<section>
+  <h2>台港澳 <span class="count" data-count="tw">4 則</span></h2>
+  <div class="news-list" data-region="tw">
+    <article id="must-2" data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">台灣研議擴大 AI 晶片出口管制，含雲端算力租用服務</div>
+      <div class="summary">台灣經濟部正評估在美台互惠貿易協定框架下擴大先進晶片出口管制範圍；立法院另有提案將管制延伸至指定雲端與遠端運算服務，草案已於 12 月 9 日流通討論。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：若法案通過，台灣 AI 雲端服務向特定市場提供算力的合規成本將提高；遊戲公司在海外部署 AI 推論或代理服務可能需要額外出口審查，現在起應評估未來服務節點的法律風險。</div>
+      <div class="footer-meta">
+        <span>2026-12-09</span>
+        <span class="sep">·</span>
+        <span>Digitimes / CASRAI</span>
+        <span class="sep">·</span>
+        <a href="https://casrai.org/news/taiwan-foreign-trade-act-ai-cloud-export-bill-december-2026" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">台灣 AI 硬體供應鏈 11 月合計營收達 1230 億美元，TSMC 年增 64%</div>
+      <div class="summary">台灣追蹤的 32 家 AI 硬體廠商 11 月合計營收 1230 億美元，TSMC 月收入年增 63.5%，Wistron 更翻倍成長；Wedbush 表示超大規模雲端對 AI 伺服器、晶片與記憶體的需求動能持續強勁。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：半導體熱潮持續印證 AI 算力需求未降溫，台廠在全球 AI 供應鏈中議價地位穩固；短期內 AI 工具因供給過剩導致成本驟降的機率低，採購或訂閱規劃可依此預期。</div>
+      <div class="footer-meta">
+        <span>2026-12-13</span>
+        <span class="sep">·</span>
+        <span>mlq.ai / Seeking Alpha</span>
+        <span class="sep">·</span>
+        <a href="https://mlq.ai/news/taiwans-top-32-ai-hardware-suppliers-hit-123b-in-november-sales-as-tsmc-jumps-635-and-wistron-doubles" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">賴清德宣布百億美元 AI 計算投資目標，沙崙智慧創新基地動土</div>
+      <div class="summary">總統賴清德於 12 月 11 日出席台南沙崙智慧創新基地動土典禮，宣布未來十年吸引約 1000 億美元 AI 計算投資的目標；基地預計 2029 年正式啟用。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：政府大規模 AI 基礎建設投資意味台灣算力生態系將在 2027–2029 年顯著擴充，在地 AI 工具取得成本與服務品質有望逐步改善，對中小型遊戲公司的 AI 導入門檻有正面影響。</div>
+      <div class="footer-meta">
+        <span>2026-12-11</span>
+        <span class="sep">·</span>
+        <span>Asia Daily</span>
+        <span class="sep">·</span>
+        <a href="https://asiadaily.org/news/22756/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">香港 SFC 虛擬資產服務牌照法案二讀，涵蓋券商、顧問、託管方</div>
+      <div class="summary">香港《2026 年虛擬資產服務立法（修訂）條例草案》於 12 月 2 日進入立法會二讀，要求在港提供加密資產交易、顧問、管理及託管服務者向 SFC 申領牌照；受金管局監管的銀行亦須向 SFC 登記。業界爭取 6 至 12 個月過渡期。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：若旗下產品涉及虛擬貨幣、NFT 或遊戲內代幣的香港服務，合規框架正快速成形；過渡期安排仍在博弈中，宜提前評估香港用戶端虛擬資產功能的法規影響範圍。</div>
+      <div class="footer-meta">
+        <span>2026-12-02</span>
+        <span class="sep">·</span>
+        <span>CoinDesk</span>
+        <span class="sep">·</span>
+        <a href="https://www.coindesk.com/policy/2026/11/20/hong-kong-moves-to-extend-crypto-licensing-rules-to-brokers-advisers-and-custodians" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2>國際 <span class="count" data-count="intl">7 則</span></h2>
+  <div class="news-list" data-region="intl">
+    <article id="must-1" data-category="work">
+      <span class="tag tag-work">🎯 工作直擊</span>
+      <div class="title">OpenAI GPT-6.3 Astra 正式上線，每百萬 token $8/$40，任務成本降最多 51%</div>
+      <div class="orig-title">OpenAI Launches GPT-6.3 Astra, Cuts Per-Task Cost 10–51%</div>
+      <div class="summary">OpenAI 於 12 月 11 日發布 GPT-6.3 Astra，定價每百萬 token $8（輸入）/ $40（輸出），與前版本相比單任務成本降低 10 至 51%；Custom GPTs 同日起開始退役。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：任務成本大幅下滑代表 AI 輔助遊戲文案、UI 翻譯、劇本量產的邊際成本再降；Custom GPT 退役須確認現有工作流是否需遷移至 Projects 或直接呼叫 API，宜本週內清點。</div>
+      <div class="footer-meta">
+        <span>2026-12-11</span>
+        <span class="sep">·</span>
+        <span>AI Weekly</span>
+        <span class="sep">·</span>
+        <a href="https://aiweekly.co/ai-news-today" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">美拒讓步晶片出口管制，國會推進限制向中國出貨 H200 法案</div>
+      <div class="orig-title">US Won't Bow to China Threats Over Chip Curbs; Congress Advances H200 Cap Bill</div>
+      <div class="summary">美貿易代表 Greer 聲明不因中國報復威脅退讓；中國 12 月 12 日發出反制警告。國會審議中的法案擬將 H200 等晶片出口中國配額上限設為美國國內供給量的 50%，且需提前 15 天通知國會審查。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：H200 配額法案若通過，中國 AI 推論成本長期高於其他地區，米哈遊等中國大廠在 AI 遊戲應用投入上將受結構性壓制；台、日、韓廠商相對優勢擴大，中長期競爭格局對台廠有利。</div>
+      <div class="footer-meta">
+        <span>2026-12-12</span>
+        <span class="sep">·</span>
+        <span>ANI News</span>
+        <span class="sep">·</span>
+        <a href="https://www.aninews.in/news/world/us/us-won8217t-bow-to-china-threats-over-chip-curbs-says-trade-chief20261214045524/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article id="must-3" data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">騰訊簽署具約束力協議，€4.48 億增持 Ubisoft Vantage Studios 至 29.56%</div>
+      <div class="orig-title">Tencent Signs Binding €448M Deal to Raise Ubisoft Vantage Studios Stake to 29.56%</div>
+      <div class="summary">騰訊簽署具約束力投資協議，向 Ubisoft 子公司 Vantage Studios 注入 €4.48 億（約 4.73 億美元），持股比例從低於 25% 升至 29.56%；交易尚待監管機構批准。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：騰訊持續以「入股而非直接控制」模式佈局歐美 3A 工作室；若你的公司曾考慮與 Ubisoft IP 合作授權開發，談判鏈上的騰訊影響力將進一步提升，合作條件與窗口期宜提前評估。</div>
+      <div class="footer-meta">
+        <span>2026-12-09</span>
+        <span class="sep">·</span>
+        <span>Game News Roundup</span>
+        <span class="sep">·</span>
+        <a href="https://the-avocado.org/2026/12/09/game-news-roundup-november-early-december-2026/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">Sony 贏得 $26 億 PlayStation 數位商店壟斷集體訴訟</div>
+      <div class="orig-title">Sony Wins $2.6B PlayStation Digital Store Monopoly Class Action</div>
+      <div class="summary">Sony 在針對 PlayStation 數位商店壟斷性的 26 億美元集體訴訟中獲得有利判決，訴訟核心為平台對數位遊戲的抽成及封閉生態系主張。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：訴訟結果為閉環平台生態提供司法背書，短期內 PlayStation 抽成結構不太可能因訴訟壓力改變；App Store 與 Google Play 的類似訴訟可參照此判決走向，遊戲開發商的「繞過平台支付」訴求難度提高。</div>
+      <div class="footer-meta">
+        <span>2026-12-09</span>
+        <span class="sep">·</span>
+        <span>Game News Roundup</span>
+        <span class="sep">·</span>
+        <a href="https://the-avocado.org/2026/12/09/game-news-roundup-november-early-december-2026/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">The Game Awards 2026：Bandai Namco 公布裝甲核心新作、傳奇深淵復刻版</div>
+      <div class="orig-title">TGA 2026: Armored Core: Prisoner's Vigil and Tales of the Abyss Reprise Announced</div>
+      <div class="summary">Bandai Namco 於 The Game Awards 2026 發表《裝甲核心：囚徒的守夜》（2027 年發售）及《傳奇深淵物語 Reprise》（PS5/Xbox Series/Switch 2/PC）；同時宣布關閉開發商 Reflector Entertainment 並裁員，Unknown 9 IP 告終。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：TGA 再次印證 IP 復刻與情懷路線是中大型發行商的核心策略；Bandai Namco 同步縮減失敗 IP 的開發線，對評估日本發行商合作風險、IP 健康度的參考意義提升。</div>
+      <div class="footer-meta">
+        <span>2026-12-12</span>
+        <span class="sep">·</span>
+        <span>Dexerto</span>
+        <span class="sep">·</span>
+        <a href="https://www.dexerto.com/gaming/everything-announced-at-the-game-awards-2026-3435783/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="industry">
+      <span class="tag tag-industry">📊 產業視野</span>
+      <div class="title">Anthropic 下一代前沿模型預訓練延遲至 2027 年 1 月</div>
+      <div class="orig-title">Anthropic Delays Next Frontier Model Pretraining Launch to January 2027</div>
+      <div class="summary">Anthropic 將原定 2026 年 11 月完成的下一代前沿模型預訓練推遲至 2027 年 1 月，官方未說明原因；另有市場傳言稱 Opus 5.6 可能聖誕前上線，官方未確認。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：Claude Opus 下一版本延遲代表現有 Opus 5.5 仍是 Anthropic 最高階選項；2027 Q1 前的 Claude 工作流規劃不需變動，Q1 後可密切關注升級窗口與新版本能力提升幅度。</div>
+      <div class="footer-meta">
+        <span>2026-12-13</span>
+        <span class="sep">·</span>
+        <span>FourWeekMBA</span>
+        <span class="sep">·</span>
+        <a href="https://fourweekmba.com/ai-weekly-roundup-13-dec-2026-anthropic-2-17x-openai-9-of-9/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+    <article data-category="strategy">
+      <span class="tag tag-strategy">🌏 策略背景</span>
+      <div class="title">中國 12 月 29 日起要求先進足式機器人出口申請許可</div>
+      <div class="orig-title">China Requires Export Licenses for Advanced Legged Robots Starting December 29</div>
+      <div class="summary">中國商務部宣布自 12 月 29 日起，特定先進足式機器人出口需申請許可，官方理由為潛在軍事應用（偵察、爆炸物處理）。此為中美科技管制對峙的最新反制動作。</div>
+      <div class="impact"><span class="impact-label">對你的意義</span>對你的意義：雖與遊戲直接關聯有限，但中國對技術出口法制化的速度加快，代表中美科技脫鉤的邊界正從晶片延伸至硬體；有規劃 AI 硬體或機器人互動類遊戲體驗的公司需留意供應鏈在兩岸間的合規風險。</div>
+      <div class="footer-meta">
+        <span>2026-12-12</span>
+        <span class="sep">·</span>
+        <span>Time News</span>
+        <span class="sep">·</span>
+        <a href="https://time.news/china-warns-of-countermeasures-over-us-tech-controls/" target="_blank" rel="noopener noreferrer">原文連結</a>
+        <button class="copy-btn" title="複製摘要">📋 複製</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="page-footer">
+  <p><strong>篩選準則</strong>：結構變化 &gt; 單一事件 · 原始資料 &gt; 二手報導 · 與你工作相關 &gt; 一般熱度 · 避開紅媒（人民日報／新華社／環球時報／大公文匯等）與純口水新聞。</p>
+</footer>
+
+</div>
+
+<div class="toast" id="toast">已複製到剪貼簿</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
